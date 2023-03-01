@@ -45,4 +45,6 @@ HCR Vocalizer, DFMini Player, or MP3 Trigger can be connected to pin 14 (TX) and
 ## Command Reference
 
 ### #SMZERO
+### #SMLIST
 ### #SMDEL
+' #SMDEL btnUP_MD
