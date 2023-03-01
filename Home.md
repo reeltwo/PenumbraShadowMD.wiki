@@ -32,9 +32,9 @@ Optional body Marcduino controller can be connected to Serial #3
 ## HCR Vocalizer
 
 HCR Vocalizer, DFMini Player, or MP3 Trigger can be connected to pin 14 (TX) and pin 35 (RX) and GND.
-Pin 14 (TX) should be connected to pin RX on header J4 on the HCR vocalizer.
-Pin 35 (RX) should be connected to pin TX on header J4 on the HCR vocalizer.
-GND should be connected to GND on HCR vocalizer.
+* Pin 14 (TX) should be connected to pin RX on header J4 on the HCR vocalizer.
+* Pin 35 (RX) should be connected to pin TX on header J4 on the HCR vocalizer.
+* GND should be connected to GND on HCR vocalizer.
 
 The Sabertooth and Syren motor controllers 
 
