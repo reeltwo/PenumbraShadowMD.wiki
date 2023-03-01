@@ -36,7 +36,7 @@ HCR Vocalizer, DFMini Player, or MP3 Trigger can be connected to pin 14 (TX) and
 * Pin 35 (RX) should be connected to pin TX on header J4 on the HCR vocalizer.
 * GND should be connected to GND on HCR vocalizer.
 
-![PenumbraShadowWhite](https://user-images.githubusercontent.com/16616950/222139363-b1623b94-8fd5-47d0-ad69-38d7331e01f9.png)
+![PenumbraShadow](https://user-images.githubusercontent.com/16616950/222174148-35ac963d-a491-414e-905c-7e4501509d47.png)
 
 ## Controller Layout
 ![SHADOW_MD_Foot_Controller-1024x643](https://user-images.githubusercontent.com/16616950/222103873-824ff88e-91da-44a4-86a5-a53952a330aa.png)
