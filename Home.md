@@ -29,7 +29,7 @@ Marcduino controller can be connected to Serial #2
 
 Optional body Marcduino controller can be connected to Serial #3
 
-## HCR Vocalizer
+## Sound Output
 
 HCR Vocalizer, DFMini Player, or MP3 Trigger can be connected to pin 14 (TX) and pin 35 (RX) and GND.
 * Pin 14 (TX) should be connected to pin RX on header J4 on the HCR vocalizer.
@@ -42,3 +42,4 @@ HCR Vocalizer, DFMini Player, or MP3 Trigger can be connected to pin 14 (TX) and
 ![SHADOW_MD_Foot_Controller-1024x643](https://user-images.githubusercontent.com/16616950/222103873-824ff88e-91da-44a4-86a5-a53952a330aa.png)
 ![SHADOW_MD_Dome_Controller-1024x643](https://user-images.githubusercontent.com/16616950/222103898-37dd48a1-9947-49d7-92aa-f2999e0b421d.png)
 
+## Command Reference
