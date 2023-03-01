@@ -44,6 +44,11 @@ HCR Vocalizer, DFMini Player, or MP3 Trigger can be connected to pin 14 (TX) and
 
 ## Command Reference
 
+### #SMRESTART
+Restart the controller.
+```
+#SMRESTART
+````
 ### #SMZERO
 Delete all preferences, reset button triggers to sketch defaults, unpair controllers.
 ```
