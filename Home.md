@@ -54,7 +54,7 @@ List all button triggers and associated commands.
 ```
 #SMLIST
 ````
-### #SMDEL`<trigger>`
+### #SMDEL<trigger>
 Reset command for specified trigger to sketch default.
 ```
 #SMDEL btnUP_MD
