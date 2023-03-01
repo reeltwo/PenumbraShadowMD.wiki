@@ -48,5 +48,6 @@ HCR Vocalizer, DFMini Player, or MP3 Trigger can be connected to pin 14 (TX) and
 ### #SMLIST
 ### #SMDEL<trigger>
 Reset command for specified trigger to sketch default.
-```    #SMDEL btnUP_MD
+```
+#SMDEL btnUP_MD
 ````
