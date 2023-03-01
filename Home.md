@@ -53,14 +53,44 @@ Delete all preferences, reset button triggers to sketch defaults, unpair control
 List all button triggers and associated commands.
 ```
 #SMLIST
-````
-### #SMDEL<trigger>
-Reset command for specified trigger to sketch default.
 ```
-#SMDEL btnUP_MD
-````
 ### #SMVOLUME<0-1000>
 Set the volume to the specified value.
 ```
 #SMVOLUME500
+````
+### #SMSTARTUP _file number_
+Set the startup sound to the specified file number.
+```
+#SMSTARTUP255
+````
+### #SMRANDMIN _milliseconds_
+Set the minimum delay before playing the next random sound.
+```
+#SMRANDMIN600
+````
+### #SMRANDMAX _milliseconds_
+Set the maximum delay before playing the next random sound.
+```
+#SMRANDMAX10000
+````
+### #SMRAND0
+Disable random sound playback.
+```
+#SMRAND0
+````
+### #SMRAND1
+Enable random sound playback.
+```
+#SMRAND1
+````
+### #SMSET _trigger_ _action_
+Set the button trigger (_trigger_) to the specified action (_action_).
+```
+#SMSET btnUP_MD $83
+````
+### #SMDEL _trigger_
+Reset command for specified trigger to sketch default.
+```
+#SMDEL btnUP_MD
 ````
