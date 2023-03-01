@@ -19,6 +19,23 @@ Unplug your dome PS3 controller and connect the Bluetooth dongle. Power on your 
 
 ## Sabertooth/Syren
 
+Sabertooth and Syren are connected to Serial #4. Both the Sabertooth and Syren should be configured for packet serial. Sabertooth (foot motor) should be address 128. Syren should be address 129. Both motor controllers are connected to the same Serial #4 TX pin (RX pin not used). All should share the same GND connection as well.
+
+## Marcduino
+
+Marcduino controller can be connected to Serial #2
+
+## Body Marcduino
+
+Optional body Marcduino controller can be connected to Serial #3
+
+## HCR Vocalizer
+
+HCR Vocalizer, DFMini Player, or MP3 Trigger can be connected to pin 14 (TX) and pin 35 (RX) and GND.
+Pin 14 (TX) should be connected to pin RX on header J4 on the HCR vocalizer.
+Pin 35 (RX) should be connected to pin TX on header J4 on the HCR vocalizer.
+GND should be connected to GND on HCR vocalizer.
+
 The Sabertooth and Syren motor controllers 
 
 ## Controller Layout
