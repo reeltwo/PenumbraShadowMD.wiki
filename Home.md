@@ -1,3 +1,7 @@
+## Web Installer
+
+A web-based installer for the latest firmware can be found here: https://reeltwo.github.io/Penumbra-Installer/
+
 ## Pairing the PS3 Adapter
 
 Connect your Bluetooth dongle. Power on the board.
