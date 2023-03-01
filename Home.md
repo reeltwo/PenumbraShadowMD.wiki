@@ -4,7 +4,6 @@ Connect your Bluetooth dongle. Power on the board.
 
 **Penumbra Shadow MD - Mar  1 2023 - ESP: [2.0.5]**
 **Bluetooth Library Started**
-![PenumbraShadow](https://user-images.githubusercontent.com/16616950/222138288-fa705c40-30d6-44c4-9f04-fa349391178c.png)
 
 Unplug the Bluetooth dongle and connect your PS3 controller via mini-USB cable. HOT SWAP while board is powered.
 
@@ -19,7 +18,6 @@ Unplug your PS3 controller and connect your second PS controller (dome controlle
 Unplug your dome PS3 controller and connect the Bluetooth dongle. Power on your PS3 controllers. The pairing should be complete.
 
 ## Sabertooth/Syren
-![PenumbraShadow](https://user-images.githubusercontent.com/16616950/222138313-3ed3fc68-7b7e-478d-a900-f9931c1d9a81.png)
 
 Sabertooth and Syren are connected to Serial #4. Both the Sabertooth and Syren should be configured for packet serial. Sabertooth (foot motor) should be address 128. Syren should be address 129. Both motor controllers are connected to the same Serial #4 TX pin (RX pin not used). All should share the same GND connection as well.
 
