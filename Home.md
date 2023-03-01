@@ -45,9 +45,22 @@ HCR Vocalizer, DFMini Player, or MP3 Trigger can be connected to pin 14 (TX) and
 ## Command Reference
 
 ### #SMZERO
+Delete all preferences, reset button triggers to sketch defaults, unpair controllers.
+```
+#SMZERO
+````
 ### #SMLIST
-### #SMDEL<trigger>
+List all button triggers and associated commands.
+```
+#SMLIST
+````
+### #SMDEL`<trigger>`
 Reset command for specified trigger to sketch default.
 ```
 #SMDEL btnUP_MD
+````
+### #SMVOLUME<0-1000>
+Set the volume to the specified value.
+```
+#SMVOLUME500
 ````
