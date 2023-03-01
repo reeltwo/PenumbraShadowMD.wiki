@@ -43,3 +43,6 @@ HCR Vocalizer, DFMini Player, or MP3 Trigger can be connected to pin 14 (TX) and
 ![SHADOW_MD_Dome_Controller-1024x643](https://user-images.githubusercontent.com/16616950/222103898-37dd48a1-9947-49d7-92aa-f2999e0b421d.png)
 
 ## Command Reference
+
+### #SMZERO
+### #SMDEL
