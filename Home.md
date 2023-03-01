@@ -96,10 +96,10 @@ Reset command for specified trigger to sketch default.
 ````
 ### #SMSOUND [0,1,2,3]
 Set the sound output module to of the following:
-0. Disabled
-0. MP3 Trigger
-0. DFMini Player
-0. HCR Vocalizer
+* 0: Disabled
+* 1: MP3 Trigger
+* 2: DFMini Player
+* 3: HCR Vocalizer
 ```
 #SMSOUND 3
 ````
