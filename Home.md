@@ -94,3 +94,12 @@ Reset command for specified trigger to sketch default.
 ```
 #SMDEL btnUP_MD
 ````
+### #SMSOUND [0,1,2,3]
+Set the sound output module to of the following:
+1. 0: Disabled
+1. 1: MP3 Trigger
+1. 2: DFMini Player
+1. 3: HCR Vocalizer
+```
+#SMSOUND 3
+````
